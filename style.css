@@ -1,0 +1,133 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    color: #333;
+}
+
+.resume-container {
+    width: 100%;
+    max-width: 900px;
+    background-color: #fff;
+    display: flex;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    min-height: 1100px;
+}
+
+/* Colors */
+:root {
+    --primary-blue: #2c3e50;
+    --light-blue: #3498db;
+    --sidebar-bg: #e1e8f0;
+}
+
+/* Left Column Styling */
+.left-col {
+    width: 35%;
+    background-color: var(--sidebar-bg);
+    padding: 40px 30px;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 30px;
+    border: 5px solid white;
+}
+
+.profile-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.left-col h2 {
+    font-size: 1.2rem;
+    color: var(--primary-blue);
+    border-bottom: 2px solid var(--light-blue);
+    margin-bottom: 15px;
+    margin-top: 30px;
+    padding-bottom: 5px;
+}
+
+.left-col p, .left-col li {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.left-col ul {
+    list-style: none;
+}
+
+/* Right Column Styling */
+.right-col {
+    width: 65%;
+    padding: 50px 40px;
+}
+
+.header-info h1 {
+    font-size: 2.5rem;
+    color: var(--primary-blue);
+    margin-bottom: 15px;
+}
+
+.summary {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #555;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+.right-col h2 {
+    font-size: 1.4rem;
+    color: var(--light-blue);
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    padding-bottom: 5px;
+}
+
+.exp-item, .edu-item {
+    margin-bottom: 20px;
+}
+
+.exp-item h3, .edu-item h3 {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.date {
+    font-weight: bold;
+    color: var(--light-blue);
+}
+
+.awards-section ul {
+    padding-left: 20px;
+}
+
+.awards-section li {
+    margin-bottom: 8px;
+}
+
+.computer-skills-section p {
+    line-height: 1.8;
+}
+
+/* Printing logic (PDF er jonno) */
+@media print {
+    body { background-color: white; padding: 0; }
+    .resume-container { box-shadow: none; width: 100%; }
+}
